@@ -1,0 +1,16 @@
+{
+  "name": "121 Checkout 练镖",
+  "short_name": "121 Checkout",
+  "description": "121 checkout 练习：每号 9 镖收 121→170，安全点/退一号，历史与 Markdown 导出",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0f14",
+  "theme_color": "#0b0f14",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
