@@ -174,7 +174,7 @@ textarea{width:100%;height:180px;margin:12px 0;background:#0e151d;color:#a9bccf;
     <button class="wide" id="apply">按这些规则重新开始</button>
     <div style="height:8px"></div>
     <button class="wide ghost" id="close">返回</button>
-    <div class="hint" style="text-align:center;margin:12px 0 0">点一次 = 一轮 3 镖的结果：收镖 1/2/3 = 在这一轮第几镖收掉，未收 = 这一轮 3 镖都没成。<br>v0.1</div>
+    <div class="hint" style="text-align:center;margin:12px 0 0">点一次 = 一轮 3 镖的结果：收镖 1/2/3 = 在这一轮第几镖收掉，未收 = 这一轮 3 镖都没成。<br>v0.2</div>
   </div>
 </div>
 
@@ -278,7 +278,7 @@ const SND = (()=>{
 document.addEventListener('pointerdown', ()=>SND.unlock(), {once:true});
 
 /* ---------- 状态 ---------- */
-function defCfg(){ return {start:121, darts:9, miss:'back', safe:false, attempts:10, route:true}; }
+function defCfg(){ return {start:121, darts:9, miss:'safe', safe:true, attempts:0, route:true}; }
 function loadCfg(){
   try{ const c=JSON.parse(localStorage.getItem(CFGK)||'null'); if(c && c.darts) return Object.assign(defCfg(), c); }catch(e){}
   return defCfg();
